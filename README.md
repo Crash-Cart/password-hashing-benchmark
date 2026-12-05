@@ -51,6 +51,6 @@ python3 hasher.py --all --user demo_user --verify 'ExamplePassphrase!'
 
 ## Repository Structure
 
-- `hasher.py` — Interactive CLI implementing salted MD5, PBKDF2-HMAC-SHA256 (600k iterations), bcrypt, and Argon2id with `time.perf_counter()` timing and verification.
+- `hasher.py` — CLI tool implementing salted MD5, PBKDF2-HMAC-SHA256 (600k iterations), bcrypt, and Argon2id with `time.perf_counter()` timing and verification.
 - `requirements.txt` — Python package dependencies (`argon2-cffi`, `bcrypt`).
 - `docs/benchmark_results.md` — Detailed RTX 3080 Hashcat commands, modes, and analysis.
