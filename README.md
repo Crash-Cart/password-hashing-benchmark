@@ -13,7 +13,7 @@ Password hash generation speed is not a reliable proxy for security—what matte
 | **Salted MD5** | `10` | 23,793,400 H/s | **5 seconds** | Unsuitable for password storage |
 | **PBKDF2-HMAC-SHA256** (600,000 iter.) | `10900` | 5,871 H/s | **1 hour 13 min** | Acceptable legacy/FIPS option |
 | **bcrypt** (cost 12) | `3200` | 787 H/s | **9 hours 9 min** | Strong legacy option |
-| **Argon2id** (`m=65536, t=3, p=4`) | `70000` (PHC ref.) | **108 H/s** | **~2 days 18 hours** | **Recommended (OWASP primary)** |
+| **Argon2id** (`m=65536, t=3, p=4`) | `70000` (PHC ref.) | **108 H/s** | **2 days 18 hours (est.)** | **Recommended (OWASP primary)** |
 
 See [docs/benchmark_results.md](docs/benchmark_results.md) for full Hashcat parameters, test methodology, and hardware details.
 
