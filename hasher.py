@@ -4,7 +4,7 @@ import hashlib  # MD5 and PBKDF2
 import bcrypt
 from argon2 import PasswordHasher
 import os  # for urandom (generate salt)
-import argparse  # organize args and vairables
+import argparse  # organize args and variables
 import json  # password hash storage
 
 """
@@ -21,10 +21,10 @@ Completed: 6/2/2026
 
 # argparse definitions
 parser = argparse.ArgumentParser(
-    prog='hashr.py',
+    prog='hasher.py',
     description='Hash and verify passwords stored in a local json.',
     formatter_class=argparse.RawDescriptionHelpFormatter, # https://network.developer.nokia.com/static/sr/learn/pysros/latest/argparse.html
-    epilog="""Example use: hashr.py --argon2 --user cool_user --input 'pasword123'
+    epilog="""Example use: hasher.py --argon2 --user cool_user --input 'password123'
 
         NOTE:
             - Algorithm selection determines output to user (argon2, bcrypt, etc.).
@@ -34,7 +34,7 @@ parser = argparse.ArgumentParser(
         Setup:
             pip install -r requirements.txt
         
-        Run in seperate directory or in /tmp/ for easy file cleanup after demo!
+        Run in a separate directory or in /tmp/ for easy file cleanup after demo!
         """
 )
 # algo selection
